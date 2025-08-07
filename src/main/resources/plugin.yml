@@ -1,0 +1,7 @@
+name: CobblestoneDrop
+version: 1.0.0
+main: com.zielinsky.cobblestonedrop.Main
+api-version: "1.20"
+author: Zielinsky
+description: A Minecraft plugin that drops cobblestone when a block is broken
+website: https://zielinsky.com

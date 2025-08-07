@@ -1,0 +1,27 @@
+# CobblestoneDrop Configuration File
+
+items:
+  COBBLESTONE:
+    maxY: 12
+    amount: 1
+    chance: 50.0
+  STONE:
+    maxY: 32
+    amount: 1
+    chance: 10.0
+  GOLD_ORE:
+    maxY: 42
+    amount: 1
+    chance: 10.0
+  IRON_ORE:
+    maxY: 22
+    amount: 1
+    chance: 10.0
+  DIAMOND:
+    maxY: 11
+    amount: 1
+    chance: 10.0
+  EMERALD:
+    maxY: 10
+    amount: 1
+    chance: 10.0
